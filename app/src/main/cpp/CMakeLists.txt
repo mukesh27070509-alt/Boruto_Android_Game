@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.22.1)
+project(tbv_engine)
+add_library(tbv_engine SHARED engine.cpp)
+find_library(gles-lib GLESv3)
+find_library(log-lib log)
+target_link_libraries(tbv_engine ${gles-lib} ${log-lib})
